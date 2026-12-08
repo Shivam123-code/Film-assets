@@ -1,0 +1,79 @@
+[
+ {
+  "id": "d01",
+  "ch": "oldlady",
+  "text": "Somebody's going to die!",
+  "t0": 85.757,
+  "t1": 88.053
+ },
+ {
+  "id": "d02",
+  "ch": "mother",
+  "text": "My children walk there!",
+  "t0": 88.413,
+  "t1": 89.596
+ },
+ {
+  "id": "d03",
+  "ch": "grumpy",
+  "text": "You've turned a road into a dance floor!",
+  "t0": 89.916,
+  "t1": 92.308
+ },
+ {
+  "id": "d04",
+  "ch": "mayor",
+  "text": "Are you... feeling all right?",
+  "t0": 96.348,
+  "t1": 99.394
+ },
+ {
+  "id": "d05",
+  "ch": "hans",
+  "text": "When you treat people like idiots, they'll behave like idiots.",
+  "t0": 100.894,
+  "t1": 104.487
+ },
+ {
+  "id": "d06",
+  "ch": "shopper",
+  "text": "It feels chaotic!",
+  "t0": 193.737,
+  "t1": 194.852
+ },
+ {
+  "id": "d07",
+  "ch": "nervous",
+  "text": "It makes me nervous!",
+  "t0": 195.292,
+  "t1": 196.466
+ },
+ {
+  "id": "d08",
+  "ch": "sweaty",
+  "text": "Every time I drive through, my hands get sweaty on the wheel!",
+  "t0": 197.126,
+  "t1": 200.364
+ },
+ {
+  "id": "d09",
+  "ch": "hans",
+  "text": "Good. That's the point. Nervous drivers watch. Comfortable drivers don't.",
+  "t0": 201.584,
+  "t1": 206.348
+ },
+ {
+  "id": "d10",
+  "ch": "reporter",
+  "text": "Weren't you scared?",
+  "t0": 257.445,
+  "t1": 258.387
+ },
+ {
+  "id": "d11",
+  "ch": "hans",
+  "text": "No. Everyone was watching me. That's the safest place in the world to be.",
+  "t0": 259.027,
+  "t1": 263.619
+ }
+]

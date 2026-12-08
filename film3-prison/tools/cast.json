@@ -1,0 +1,1348 @@
+{
+ "prof": {
+  "macro": {
+   "gender": 1.0,
+   "age": 0.74,
+   "muscle": 0.42,
+   "weight": 0.5,
+   "height": 0.55,
+   "proportions": 0.6,
+   "race": {
+    "caucasian": 0.9,
+    "asian": 0.1,
+    "african": 0.0
+   }
+  },
+  "skin": "middleage_caucasian_male",
+  "skinres": 2048,
+  "eyes": "lightblue",
+  "browC": "#8a8178",
+  "targets": {
+   "nose/nose-scale-depth-incr": 0.3,
+   "eyebrows/eyebrows-angle-up": 0.3
+  },
+  "proxies": [
+   [
+    "eyes",
+    "high-poly",
+    {}
+   ],
+   [
+    "eyebrows",
+    "eyebrow002",
+    {}
+   ],
+   [
+    "eyelashes",
+    "eyelashes02",
+    {}
+   ],
+   [
+    "teeth",
+    "teeth_base",
+    {}
+   ],
+   [
+    "tongue",
+    "tongue01",
+    {}
+   ],
+   [
+    "hair",
+    "short02",
+    {
+     "tint": "#a39c94"
+    }
+   ],
+   [
+    "clothes",
+    "elvs_male_coveralls_1",
+    {
+     "tint": "#e8651c"
+    }
+   ],
+   [
+    "clothes",
+    "shoes05",
+    {}
+   ]
+  ]
+ },
+ "tough": {
+  "macro": {
+   "gender": 1.0,
+   "age": 0.45,
+   "muscle": 0.95,
+   "weight": 0.68,
+   "height": 0.62,
+   "proportions": 0.5,
+   "race": {
+    "caucasian": 0.25,
+    "asian": 0.0,
+    "african": 0.75
+   }
+  },
+  "skin": "middleage_african_male",
+  "eyes": "brown",
+  "browC": "#1a1412",
+  "proxies": [
+   [
+    "eyes",
+    "high-poly",
+    {}
+   ],
+   [
+    "eyebrows",
+    "eyebrow006",
+    {}
+   ],
+   [
+    "eyelashes",
+    "eyelashes01",
+    {}
+   ],
+   [
+    "teeth",
+    "teeth_base",
+    {}
+   ],
+   [
+    "tongue",
+    "tongue01",
+    {}
+   ],
+   [
+    "hair",
+    "short04",
+    {
+     "tint": "#2a2420"
+    }
+   ],
+   [
+    "clothes",
+    "elvs_male_coveralls_1",
+    {
+     "tint": "#e8651c"
+    }
+   ],
+   [
+    "clothes",
+    "shoes05",
+    {}
+   ]
+  ]
+ },
+ "mom": {
+  "macro": {
+   "gender": 0.0,
+   "age": 0.4,
+   "muscle": 0.4,
+   "weight": 0.45,
+   "height": 0.68,
+   "proportions": 0.7,
+   "race": {
+    "caucasian": 0.55,
+    "asian": 0.45,
+    "african": 0.0
+   }
+  },
+  "skin": "young_caucasian_female",
+  "eyes": "green",
+  "browC": "#3a2418",
+  "proxies": [
+   [
+    "eyes",
+    "high-poly",
+    {}
+   ],
+   [
+    "eyebrows",
+    "eyebrow010",
+    {}
+   ],
+   [
+    "eyelashes",
+    "eyelashes03",
+    {}
+   ],
+   [
+    "teeth",
+    "teeth_base",
+    {}
+   ],
+   [
+    "tongue",
+    "tongue01",
+    {}
+   ],
+   [
+    "hair",
+    "ponytail01",
+    {
+     "tint": "#6a4630"
+    }
+   ],
+   [
+    "clothes",
+    "elvs_male_coveralls_1",
+    {
+     "tint": "#e8651c"
+    }
+   ],
+   [
+    "clothes",
+    "shoes05",
+    {}
+   ]
+  ]
+ },
+ "oldcon": {
+  "macro": {
+   "gender": 1.0,
+   "age": 0.97,
+   "muscle": 0.3,
+   "weight": 0.38,
+   "height": 0.45,
+   "proportions": 0.5,
+   "race": {
+    "caucasian": 1.0,
+    "asian": 0.0,
+    "african": 0.0
+   }
+  },
+  "skin": "jartur69_old_slavic_male_with_genitals_and_beard",
+  "eyes": "grey",
+  "browC": "#d8d2c8",
+  "proxies": [
+   [
+    "eyes",
+    "high-poly",
+    {}
+   ],
+   [
+    "eyebrows",
+    "eyebrow001",
+    {}
+   ],
+   [
+    "eyelashes",
+    "eyelashes01",
+    {}
+   ],
+   [
+    "teeth",
+    "teeth_base",
+    {}
+   ],
+   [
+    "tongue",
+    "tongue01",
+    {}
+   ],
+   [
+    "hair",
+    "short01",
+    {
+     "tint": "#e2ddd4"
+    }
+   ],
+   [
+    "clothes",
+    "elvs_male_coveralls_1",
+    {
+     "tint": "#e8651c"
+    }
+   ],
+   [
+    "clothes",
+    "shoes05",
+    {}
+   ]
+  ]
+ },
+ "judge": {
+  "macro": {
+   "gender": 1.0,
+   "age": 0.9,
+   "muscle": 0.4,
+   "weight": 0.62,
+   "height": 0.48,
+   "proportions": 0.5,
+   "race": {
+    "caucasian": 0.7,
+    "asian": 0.0,
+    "african": 0.3
+   }
+  },
+  "skin": "old_caucasian_male",
+  "eyes": "brown",
+  "browC": "#cfc8be",
+  "targets": {
+   "nose/nose-scale-vert-incr": 0.4,
+   "nose/nose-hump-incr": 0.5
+  },
+  "proxies": [
+   [
+    "eyes",
+    "high-poly",
+    {}
+   ],
+   [
+    "eyebrows",
+    "eyebrow003",
+    {}
+   ],
+   [
+    "eyelashes",
+    "eyelashes01",
+    {}
+   ],
+   [
+    "teeth",
+    "teeth_base",
+    {}
+   ],
+   [
+    "tongue",
+    "tongue01",
+    {}
+   ],
+   [
+    "hair",
+    "short01",
+    {
+     "tint": "#d6d0c6"
+    }
+   ],
+   [
+    "clothes",
+    "donitz_monk_robe",
+    {
+     "tint": "#1c1a1e",
+     "rough": 0.7
+    }
+   ],
+   [
+    "clothes",
+    "shoes04",
+    {}
+   ]
+  ]
+ },
+ "guard1": {
+  "macro": {
+   "gender": 1.0,
+   "age": 0.55,
+   "muscle": 0.62,
+   "weight": 0.66,
+   "height": 0.5,
+   "proportions": 0.5,
+   "race": {
+    "caucasian": 0.9,
+    "asian": 0.1,
+    "african": 0.0
+   }
+  },
+  "skin": "young_caucasian_male",
+  "eyes": "blue",
+  "browC": "#6a4a30",
+  "proxies": [
+   [
+    "eyes",
+    "high-poly",
+    {}
+   ],
+   [
+    "eyebrows",
+    "eyebrow005",
+    {}
+   ],
+   [
+    "eyelashes",
+    "eyelashes01",
+    {}
+   ],
+   [
+    "teeth",
+    "teeth_base",
+    {}
+   ],
+   [
+    "tongue",
+    "tongue01",
+    {}
+   ],
+   [
+    "hair",
+    "short03",
+    {
+     "tint": "#7a5236"
+    }
+   ],
+   [
+    "clothes",
+    "male_casualsuit01",
+    {
+     "tint2": {
+      "top": "#8fa9c4",
+      "bottom": "#1f2b45"
+     }
+    }
+   ],
+   [
+    "clothes",
+    "mindfront_patrol_cap",
+    {
+     "tint": "#1d2740",
+     "hat": 1
+    }
+   ],
+   [
+    "clothes",
+    "shoes04",
+    {}
+   ]
+  ]
+ },
+ "guard2": {
+  "macro": {
+   "gender": 1.0,
+   "age": 0.48,
+   "muscle": 0.55,
+   "weight": 0.55,
+   "height": 0.5,
+   "proportions": 0.5,
+   "race": {
+    "caucasian": 0.1,
+    "asian": 0.0,
+    "african": 0.9
+   }
+  },
+  "skin": "young_african_male",
+  "eyes": "brown",
+  "browC": "#141010",
+  "proxies": [
+   [
+    "eyes",
+    "high-poly",
+    {}
+   ],
+   [
+    "eyebrows",
+    "eyebrow006",
+    {}
+   ],
+   [
+    "eyelashes",
+    "eyelashes01",
+    {}
+   ],
+   [
+    "teeth",
+    "teeth_base",
+    {}
+   ],
+   [
+    "tongue",
+    "tongue01",
+    {}
+   ],
+   [
+    "hair",
+    "short04",
+    {
+     "tint": "#1e1a18"
+    }
+   ],
+   [
+    "clothes",
+    "male_casualsuit01",
+    {
+     "tint2": {
+      "top": "#8fa9c4",
+      "bottom": "#1f2b45"
+     }
+    }
+   ],
+   [
+    "clothes",
+    "mindfront_patrol_cap",
+    {
+     "tint": "#1d2740",
+     "hat": 1
+    }
+   ],
+   [
+    "clothes",
+    "shoes04",
+    {}
+   ]
+  ]
+ },
+ "guard3": {
+  "macro": {
+   "gender": 1.0,
+   "age": 0.62,
+   "muscle": 0.5,
+   "weight": 0.75,
+   "height": 0.45,
+   "proportions": 0.5,
+   "race": {
+    "caucasian": 0.2,
+    "asian": 0.8,
+    "african": 0.0
+   }
+  },
+  "skin": "middleage_asian_male",
+  "eyes": "brown",
+  "browC": "#1a1412",
+  "proxies": [
+   [
+    "eyes",
+    "high-poly",
+    {}
+   ],
+   [
+    "eyebrows",
+    "eyebrow004",
+    {}
+   ],
+   [
+    "eyelashes",
+    "eyelashes01",
+    {}
+   ],
+   [
+    "teeth",
+    "teeth_base",
+    {}
+   ],
+   [
+    "tongue",
+    "tongue01",
+    {}
+   ],
+   [
+    "hair",
+    "short04",
+    {
+     "tint": "#2a2420"
+    }
+   ],
+   [
+    "clothes",
+    "male_casualsuit01",
+    {
+     "tint2": {
+      "top": "#8fa9c4",
+      "bottom": "#1f2b45"
+     }
+    }
+   ],
+   [
+    "clothes",
+    "mindfront_patrol_cap",
+    {
+     "tint": "#1d2740",
+     "hat": 1
+    }
+   ],
+   [
+    "clothes",
+    "shoes04",
+    {}
+   ]
+  ]
+ },
+ "captain": {
+  "macro": {
+   "gender": 1.0,
+   "age": 0.68,
+   "muscle": 0.55,
+   "weight": 0.85,
+   "height": 0.5,
+   "proportions": 0.5,
+   "race": {
+    "caucasian": 1.0,
+    "asian": 0.0,
+    "african": 0.0
+   }
+  },
+  "skin": "jartur69_middleage_slavic_male_with_genitals_and_beard",
+  "eyes": "grey",
+  "browC": "#4a3a30",
+  "proxies": [
+   [
+    "eyes",
+    "high-poly",
+    {}
+   ],
+   [
+    "eyebrows",
+    "eyebrow007",
+    {}
+   ],
+   [
+    "eyelashes",
+    "eyelashes01",
+    {}
+   ],
+   [
+    "teeth",
+    "teeth_base",
+    {}
+   ],
+   [
+    "tongue",
+    "tongue01",
+    {}
+   ],
+   [
+    "hair",
+    "short01",
+    {
+     "tint": "#6a5a4c"
+    }
+   ],
+   [
+    "clothes",
+    "male_casualsuit01",
+    {
+     "tint2": {
+      "top": "#2a3858",
+      "bottom": "#1a2238"
+     }
+    }
+   ],
+   [
+    "clothes",
+    "mindfront_patrol_cap",
+    {
+     "tint": "#151c30",
+     "hat": 1
+    }
+   ],
+   [
+    "clothes",
+    "shoes04",
+    {}
+   ]
+  ]
+ },
+ "lawyer1": {
+  "macro": {
+   "gender": 1.0,
+   "age": 0.58,
+   "muscle": 0.5,
+   "weight": 0.5,
+   "height": 0.62,
+   "proportions": 0.7,
+   "race": {
+    "caucasian": 0.6,
+    "asian": 0.4,
+    "african": 0.0
+   }
+  },
+  "skin": "young_caucasian_male2",
+  "eyes": "brown",
+  "browC": "#2a2018",
+  "proxies": [
+   [
+    "eyes",
+    "high-poly",
+    {}
+   ],
+   [
+    "eyebrows",
+    "eyebrow005",
+    {}
+   ],
+   [
+    "eyelashes",
+    "eyelashes01",
+    {}
+   ],
+   [
+    "teeth",
+    "teeth_base",
+    {}
+   ],
+   [
+    "tongue",
+    "tongue01",
+    {}
+   ],
+   [
+    "hair",
+    "short02",
+    {
+     "tint": "#2e241e"
+    }
+   ],
+   [
+    "clothes",
+    "toigo_male_suit_tie_and_jacket",
+    {}
+   ],
+   [
+    "clothes",
+    "shoes04",
+    {}
+   ]
+  ]
+ },
+ "lawyer2": {
+  "macro": {
+   "gender": 0.0,
+   "age": 0.55,
+   "muscle": 0.45,
+   "weight": 0.48,
+   "height": 0.5,
+   "proportions": 0.7,
+   "race": {
+    "caucasian": 0.2,
+    "asian": 0.0,
+    "african": 0.8
+   }
+  },
+  "skin": "middleage_african_female",
+  "eyes": "brown",
+  "browC": "#141010",
+  "proxies": [
+   [
+    "eyes",
+    "high-poly",
+    {}
+   ],
+   [
+    "eyebrows",
+    "eyebrow010",
+    {}
+   ],
+   [
+    "eyelashes",
+    "eyelashes03",
+    {}
+   ],
+   [
+    "teeth",
+    "teeth_base",
+    {}
+   ],
+   [
+    "tongue",
+    "tongue01",
+    {}
+   ],
+   [
+    "hair",
+    "bob01",
+    {
+     "tint": "#1c1816"
+    }
+   ],
+   [
+    "clothes",
+    "toigo_female_suit",
+    {}
+   ],
+   [
+    "clothes",
+    "shoes04",
+    {}
+   ]
+  ]
+ },
+ "reporter": {
+  "macro": {
+   "gender": 0.0,
+   "age": 0.7,
+   "muscle": 0.35,
+   "weight": 0.58,
+   "height": 0.6,
+   "proportions": 0.6,
+   "race": {
+    "caucasian": 1.0,
+    "asian": 0.0,
+    "african": 0.0
+   }
+  },
+  "skin": "middleage_caucasian_female",
+  "eyes": "bluegreen",
+  "browC": "#8a6a50",
+  "proxies": [
+   [
+    "eyes",
+    "high-poly",
+    {}
+   ],
+   [
+    "eyebrows",
+    "eyebrow011",
+    {}
+   ],
+   [
+    "eyelashes",
+    "eyelashes03",
+    {}
+   ],
+   [
+    "teeth",
+    "teeth_base",
+    {}
+   ],
+   [
+    "tongue",
+    "tongue01",
+    {}
+   ],
+   [
+    "hair",
+    "bob02",
+    {
+     "tint": "#c9a074"
+    }
+   ],
+   [
+    "clothes",
+    "female_elegantsuit01",
+    {}
+   ],
+   [
+    "clothes",
+    "shoes04",
+    {}
+   ]
+  ]
+ },
+ "manager": {
+  "macro": {
+   "gender": 1.0,
+   "age": 0.66,
+   "muscle": 0.4,
+   "weight": 0.72,
+   "height": 0.5,
+   "proportions": 0.5,
+   "race": {
+    "caucasian": 1.0,
+    "asian": 0.0,
+    "african": 0.0
+   }
+  },
+  "skin": "middleage_caucasian_male",
+  "eyes": "brown",
+  "browC": "#3a2a20",
+  "targets": {
+   "nose/nose-scale-horiz-incr": 0.4
+  },
+  "proxies": [
+   [
+    "eyes",
+    "high-poly",
+    {}
+   ],
+   [
+    "eyebrows",
+    "eyebrow002",
+    {}
+   ],
+   [
+    "eyelashes",
+    "eyelashes01",
+    {}
+   ],
+   [
+    "teeth",
+    "teeth_base",
+    {}
+   ],
+   [
+    "tongue",
+    "tongue01",
+    {}
+   ],
+   [
+    "hair",
+    "short02",
+    {
+     "tint": "#3e2e22"
+    }
+   ],
+   [
+    "clothes",
+    "toigo_male_double-breasted_suit",
+    {}
+   ],
+   [
+    "clothes",
+    "shoes01",
+    {}
+   ]
+  ]
+ },
+ "cop1": {
+  "macro": {
+   "gender": 1.0,
+   "age": 0.5,
+   "muscle": 0.6,
+   "weight": 0.6,
+   "height": 0.55,
+   "proportions": 0.5,
+   "race": {
+    "caucasian": 0.5,
+    "asian": 0.0,
+    "african": 0.5
+   }
+  },
+  "skin": "middleage_african_male",
+  "eyes": "brown",
+  "browC": "#1a1412",
+  "proxies": [
+   [
+    "eyes",
+    "high-poly",
+    {}
+   ],
+   [
+    "eyebrows",
+    "eyebrow006",
+    {}
+   ],
+   [
+    "eyelashes",
+    "eyelashes01",
+    {}
+   ],
+   [
+    "teeth",
+    "teeth_base",
+    {}
+   ],
+   [
+    "tongue",
+    "tongue01",
+    {}
+   ],
+   [
+    "hair",
+    "short04",
+    {
+     "tint": "#1e1a18"
+    }
+   ],
+   [
+    "clothes",
+    "male_casualsuit01",
+    {
+     "tint2": {
+      "top": "#22304e",
+      "bottom": "#161c2c"
+     }
+    }
+   ],
+   [
+    "clothes",
+    "mindfront_patrol_cap",
+    {
+     "tint": "#121828",
+     "hat": 1
+    }
+   ],
+   [
+    "clothes",
+    "shoes04",
+    {}
+   ]
+  ]
+ },
+ "cop2": {
+  "macro": {
+   "gender": 1.0,
+   "age": 0.42,
+   "muscle": 0.6,
+   "weight": 0.55,
+   "height": 0.58,
+   "proportions": 0.5,
+   "race": {
+    "caucasian": 1.0,
+    "asian": 0.0,
+    "african": 0.0
+   }
+  },
+  "skin": "young_caucasian_male",
+  "eyes": "blue",
+  "browC": "#8a6a40",
+  "proxies": [
+   [
+    "eyes",
+    "high-poly",
+    {}
+   ],
+   [
+    "eyebrows",
+    "eyebrow005",
+    {}
+   ],
+   [
+    "eyelashes",
+    "eyelashes01",
+    {}
+   ],
+   [
+    "teeth",
+    "teeth_base",
+    {}
+   ],
+   [
+    "tongue",
+    "tongue01",
+    {}
+   ],
+   [
+    "hair",
+    "short01",
+    {
+     "tint": "#a07a48"
+    }
+   ],
+   [
+    "clothes",
+    "male_casualsuit01",
+    {
+     "tint2": {
+      "top": "#22304e",
+      "bottom": "#161c2c"
+     }
+    }
+   ],
+   [
+    "clothes",
+    "mindfront_patrol_cap",
+    {
+     "tint": "#121828",
+     "hat": 1
+    }
+   ],
+   [
+    "clothes",
+    "shoes04",
+    {}
+   ]
+  ]
+ },
+ "teller": {
+  "macro": {
+   "gender": 0.0,
+   "age": 0.42,
+   "muscle": 0.4,
+   "weight": 0.5,
+   "height": 0.66,
+   "proportions": 0.7,
+   "race": {
+    "caucasian": 0.3,
+    "asian": 0.7,
+    "african": 0.0
+   }
+  },
+  "skin": "young_asian_female",
+  "eyes": "brown",
+  "browC": "#1a1412",
+  "proxies": [
+   [
+    "eyes",
+    "high-poly",
+    {}
+   ],
+   [
+    "eyebrows",
+    "eyebrow010",
+    {}
+   ],
+   [
+    "eyelashes",
+    "eyelashes03",
+    {}
+   ],
+   [
+    "teeth",
+    "teeth_base",
+    {}
+   ],
+   [
+    "tongue",
+    "tongue01",
+    {}
+   ],
+   [
+    "hair",
+    "bob01",
+    {
+     "tint": "#201a16"
+    }
+   ],
+   [
+    "clothes",
+    "toigo_female_suit",
+    {}
+   ],
+   [
+    "clothes",
+    "shoes04",
+    {}
+   ]
+  ]
+ },
+ "prof2": {
+  "macro": {
+   "gender": 1.0,
+   "age": 0.74,
+   "muscle": 0.42,
+   "weight": 0.5,
+   "height": 0.55,
+   "proportions": 0.6,
+   "race": {
+    "caucasian": 0.9,
+    "asian": 0.1,
+    "african": 0.0
+   }
+  },
+  "skin": "middleage_caucasian_male",
+  "skinres": 2048,
+  "eyes": "lightblue",
+  "browC": "#8a8178",
+  "targets": {
+   "nose/nose-scale-depth-incr": 0.3,
+   "eyebrows/eyebrows-angle-up": 0.3
+  },
+  "proxies": [
+   [
+    "eyes",
+    "high-poly",
+    {}
+   ],
+   [
+    "eyebrows",
+    "eyebrow002",
+    {}
+   ],
+   [
+    "eyelashes",
+    "eyelashes02",
+    {}
+   ],
+   [
+    "teeth",
+    "teeth_base",
+    {}
+   ],
+   [
+    "tongue",
+    "tongue01",
+    {}
+   ],
+   [
+    "hair",
+    "short04",
+    {
+     "tint": "#a8a298"
+    }
+   ],
+   [
+    "clothes",
+    "male_casualsuit03",
+    {}
+   ],
+   [
+    "clothes",
+    "shoes01",
+    {}
+   ]
+  ]
+ },
+ "wife": {
+  "macro": {
+   "gender": 0.0,
+   "age": 0.58,
+   "muscle": 0.4,
+   "weight": 0.5,
+   "height": 0.6,
+   "proportions": 0.7,
+   "race": {
+    "caucasian": 1.0,
+    "asian": 0.0,
+    "african": 0.0
+   }
+  },
+  "skin": "middleage_caucasian_female",
+  "eyes": "brown",
+  "browC": "#5a3a24",
+  "proxies": [
+   [
+    "eyes",
+    "high-poly",
+    {}
+   ],
+   [
+    "eyelashes",
+    "eyelashes01",
+    {}
+   ],
+   [
+    "teeth",
+    "teeth_base",
+    {}
+   ],
+   [
+    "tongue",
+    "tongue01",
+    {}
+   ],
+   [
+    "eyebrows",
+    "eyebrow010",
+    {}
+   ],
+   [
+    "hair",
+    "bob01",
+    {
+     "tint": "#7a4a2a"
+    }
+   ],
+   [
+    "clothes",
+    "female_casualsuit01",
+    {}
+   ],
+   [
+    "clothes",
+    "shoes05",
+    {}
+   ]
+  ]
+ },
+ "kid1": {
+  "macro": {
+   "gender": 1.0,
+   "age": 0.15,
+   "muscle": 0.5,
+   "weight": 0.5,
+   "height": 0.5,
+   "proportions": 0.5,
+   "race": {
+    "caucasian": 1.0,
+    "asian": 0.0,
+    "african": 0.0
+   }
+  },
+  "skin": "young_caucasian_male",
+  "eyes": "brown",
+  "browC": "#5a3a24",
+  "proxies": [
+   [
+    "eyes",
+    "high-poly",
+    {}
+   ],
+   [
+    "eyelashes",
+    "eyelashes01",
+    {}
+   ],
+   [
+    "teeth",
+    "teeth_base",
+    {}
+   ],
+   [
+    "tongue",
+    "tongue01",
+    {}
+   ],
+   [
+    "eyebrows",
+    "eyebrow005",
+    {}
+   ],
+   [
+    "hair",
+    "short02",
+    {
+     "tint": "#6a4428"
+    }
+   ],
+   [
+    "clothes",
+    "male_casualsuit02",
+    {}
+   ],
+   [
+    "clothes",
+    "shoes05",
+    {}
+   ]
+  ]
+ },
+ "kid2": {
+  "macro": {
+   "gender": 0.0,
+   "age": 0.12,
+   "muscle": 0.5,
+   "weight": 0.5,
+   "height": 0.5,
+   "proportions": 0.5,
+   "race": {
+    "caucasian": 1.0,
+    "asian": 0.0,
+    "african": 0.0
+   }
+  },
+  "skin": "young_caucasian_female",
+  "eyes": "blue",
+  "browC": "#7a5a3a",
+  "proxies": [
+   [
+    "eyes",
+    "high-poly",
+    {}
+   ],
+   [
+    "eyelashes",
+    "eyelashes01",
+    {}
+   ],
+   [
+    "teeth",
+    "teeth_base",
+    {}
+   ],
+   [
+    "tongue",
+    "tongue01",
+    {}
+   ],
+   [
+    "eyebrows",
+    "eyebrow010",
+    {}
+   ],
+   [
+    "hair",
+    "ponytail01",
+    {
+     "tint": "#9a6a3a"
+    }
+   ],
+   [
+    "clothes",
+    "female_casualsuit01",
+    {}
+   ],
+   [
+    "clothes",
+    "shoes05",
+    {}
+   ]
+  ]
+ }
+}

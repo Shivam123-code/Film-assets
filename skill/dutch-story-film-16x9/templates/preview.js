@@ -1,0 +1,11 @@
+// node preview.js views.json outdir  — views: [{name, p, g, f, t, sky, hump, ...extra window vars}]
+const http = require('http'), fs = require('fs'), path = require('path'); const { chromium } = require('playwright');
+const ROOT = __dirname; const types = { '.js': 'text/javascript', '.html': 'text/html', '.json': 'application/json', '.woff2': 'font/woff2', '.gltf': 'model/gltf+json', '.bin': 'application/octet-stream', '.jpg': 'image/jpeg', '.hdr': 'application/octet-stream', '.png': 'image/png' };
+const views = JSON.parse(fs.readFileSync(process.argv[2])); const out = process.argv[3] || 'prev'; fs.mkdirSync(out, { recursive: true }); const port = +(process.env.PORT || 8950);
+const srv = http.createServer((q, r) => { let p = decodeURIComponent(q.url.split('?')[0]); if (p === '/') p = '/web/index.html'; const f = path.join(ROOT, p); if (!f.startsWith(ROOT) || !fs.existsSync(f)) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'Content-Type': types[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r); }).listen(port, async () => {
+  const b = await chromium.launch({ args: (process.env.GLARGS || '').split(' ').filter(Boolean) }); const pg = await b.newPage({ viewport: { width: 1920, height: 1080 } }); if (process.env.RES) { const [rw, rh] = process.env.RES.split('x').map(Number); await pg.addInitScript(`window.RES_W=${rw};window.RES_H=${rh};`); }
+  pg.on('console', m => { if (m.type() === 'error' || process.env.VERBOSE) console.log('PAGE', m.text()); }); pg.on('pageerror', e => console.log('PAGEERR', e.message, (e.stack || '').slice(0, 800)));
+  const t0 = Date.now(); await pg.goto(`http://localhost:${port}/`); await pg.waitForFunction('window.READY === true', null, { timeout: 300000 }); console.log('load', Date.now() - t0, 'ms');
+  for (const v of views) { const t1 = Date.now(); await pg.evaluate(v => { window.NOCAP = 1; window.DBGCAM = v.p ? { p: v.p, g: v.g, f: v.f } : null; Object.assign(window, v.extra || {}); }, v);
+    const d = v.card ? await pg.evaluate(c => window.cardPNG(c), v.card) : await pg.evaluate(f => window.renderFrame(f), Math.round((v.t || 0) * 30)); fs.writeFileSync(path.join(out, v.name + (v.card ? '.png' : '.jpg')), Buffer.from(d.split(',')[1], 'base64')); console.log(v.name, Date.now() - t1, 'ms'); }
+  await b.close(); srv.close(); });
