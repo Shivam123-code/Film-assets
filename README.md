@@ -1,43 +1,47 @@
-# Story film assets
+# Film assets: two YouTube channels
 
-This repository keeps the animated story films and their reusable assets, so a new Claude Code session can pick them up without rebuilding anything. Start a new session with this repository selected.
+This private repository keeps everything needed to make more films without rebuilding from scratch. Start a new Claude Code session with this repository selected. **The two channels have different styles, so never mix them.**
 
-## What is here
+| Folder | Channel | Look |
+|---|---|---|
+| `2d-crayon-channel/` | 2D crayon cartoon channel ("traffic light", "bridge" films) | ink-and-crayon 3D world with **2D cartoon card characters** |
+| `3d-realistic-channel/` | Realistic 3D channel ("The Prisoner Who Begged to Stay") | **realistic 3D people** (MakeHuman cast) with real expressions |
 
-| Folder | Contents |
+## 2d-crayon-channel/
+
+- `skill/dutch-story-film-16x9/` and `.zip`: the skill for this channel. It is the same version that is installed in the Claude account (6 December 2026).
+
+## 3d-realistic-channel/
+
+- `skill/realistic-3d-story-film-16x9/` and `.zip`: the skill for this channel: the full recipe, code templates, QA tools, thumbnail method and reference frames. Upload the zip to claude.ai (Customize → Skills) as its **own** skill.
+- `film3-prison/`: the complete working project of "The Prisoner Who Begged to Stay" (5:02, 16:9).
+
+| Path | Contents |
 |---|---|
-| `skill/` | The `dutch-story-film-16x9` skill: the full recipe (`SKILL.md`), all code templates and the QA tools. `dutch-story-film-16x9.zip` is the same skill, ready to upload to claude.ai (Customize → Skills). |
-| `film3-prison/` | The complete working project of **"The Prisoner Who Begged to Stay"** (5:02, 16:9). Its contents are listed below. |
-| `film3-prison/web/mh/` | **The 21 built 3D characters.** These are realistic MakeHuman people with face shapes and visemes, used by `web/mhchar.js` and `web/actor.js`. |
-| `film3-prison/assets3/` | CC0 textures, models and HDRI from Poly Haven. |
-| `film3-prison/audio/` | Narration and character takes, `vo.wav`, `mix.wav`, `words.json`, `lips.json`, `lines.json` and `events.json`. |
-| `film3-prison/out/` | Thumbnails (4K + 720p), the YouTube upload sheet and the captions. |
-| `film3-prison/thumbplates/` | The staged thumbnail plates, before text was added. |
+| `web/mh/` | **the 20 built 3D characters** (json + bin + textures) |
+| `web/*.js` | world, acting rig, camera, post and app code |
+| `assets/`, `assets3/` | CC0 Poly Haven models, textures and HDRI |
+| `audio/` | narration and character takes, `vo.wav`, `mix.wav`, `words.json`, `lips.json`, `lines.json`, `events.json` |
+| `tools/` | `mhbuild.py` + `cast.json` (rebuild or extend the cast) |
+| `qa_final/` | QA scripts: flicker scan, camera clearance, camera speed audit |
+| `thumbplates/`, `out/` | thumbnail plates, final thumbnails, YouTube upload sheet, captions |
 
-`film3-prison/` holds:
-- the code (`web/app3.js`, `web/world3.js`, `web/cam.js`, `web/actor.js`)
-- the cast (`web/mh/`)
-- the downloaded assets (`assets3/`)
-- the voices and sound (`audio/`)
-- the render and encode scripts
-- the QA scripts (`qa_final/`)
+### Not stored
 
-## Not stored here
+- the rendered frames (4.5 GB): rebuild with `full_render.sh`
+- the final MP4 (374 MB, over GitHub's 100 MB file limit): rebuild with `encode.sh`
+- the MakeHuman source data (about 3.4 GB): only needed for brand-new characters; the skill's section 4.1 lists the downloads
 
-- **The rendered frames** (4.5 GB). Rebuild them with `full_render.sh`.
-- **The final MP4** (374 MB). It is over GitHub's 100 MB file limit. Rebuild it with `encode.sh` after rendering.
-- **The MakeHuman source data** (about 3.4 GB). It is only needed to build *new* characters. `skill/.../templates3/tools/mhbuild.py` and `cast.json` rebuild the cast, and `SKILL.md` section 15.1 lists the downloads.
-
-## Restore in a new session
+### Restore film 3 in a new session
 
 ```bash
-cp -r film3-prison ~/prison && cd ~/prison
+cp -r 3d-realistic-channel/film3-prison ~/prison && cd ~/prison
 npm install three@0.160 @fontsource/nunito
 apt-get install -y mesa-vulkan-drivers libegl-mesa0 libegl1 ffmpeg
 pip install numpy scipy soundfile pillow faster-whisper
 ```
 
-Then follow `skill/dutch-story-film-16x9/SKILL.md`. A smoke test renders two frames:
+Smoke test (the GPU variables are in the skill, section 1):
 
 ```bash
 LIST=0,90 PORT=8920 node render_bench.js 0 0 test
