@@ -43,4 +43,14 @@ Then follow `skill/dutch-story-film-16x9/SKILL.md`. A smoke test renders two fra
 LIST=0,90 PORT=8920 node render_bench.js 0 0 test
 ```
 
+## Credits
+
+- **3D characters:** built from MakeHuman assets (CC0, makehumancommunity.org). Two community assets are CC BY 4.0:
+  - "Male coveralls" by Elvaerwyn
+  - "Patrol cap" by Mindfront
+
+  Keep this credit wherever the characters are used or shared.
+- **Textures, models and HDRI:** Poly Haven (CC0).
+- **Narration and character voices:** AI-generated.
+
 API keys are never stored in this repository. The Gemini key is passed only as the environment variable `GK`, at run time.
