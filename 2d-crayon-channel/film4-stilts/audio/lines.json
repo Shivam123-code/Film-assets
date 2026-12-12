@@ -1,0 +1,44 @@
+[
+ {
+  "id": "d01",
+  "ch": "trader",
+  "text": "Look, a town on tiptoes! What are you scared of, the sand?",
+  "t0": 24.605,
+  "t1": 33.09
+ },
+ {
+  "id": "d02",
+  "ch": "youth",
+  "text": "Why the stilts? Why the rule?",
+  "t0": 67.414,
+  "t1": 70.207
+ },
+ {
+  "id": "d03",
+  "ch": "elder",
+  "text": "Because the river remembers.",
+  "t0": 73.367,
+  "t1": 77.25
+ },
+ {
+  "id": "d04",
+  "ch": "merchant",
+  "text": "Why climb when you can walk? Why live like a bird when you can live like a king?",
+  "t0": 99.016,
+  "t1": 105.947
+ },
+ {
+  "id": "d05",
+  "ch": "cheeky",
+  "text": "Need a hand, Grandpa?",
+  "t0": 130.961,
+  "t1": 133.092
+ },
+ {
+  "id": "d06",
+  "ch": "elder2",
+  "text": "Need a hand?",
+  "t0": 251.851,
+  "t1": 253.089
+ }
+]
