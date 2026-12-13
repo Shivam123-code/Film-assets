@@ -1,0 +1,86 @@
+[
+ {
+  "id": "d01",
+  "ch": "hale",
+  "text": "Morning, Firecracker. Blown yourself up yet?",
+  "t0": 36.552,
+  "t1": 39.981
+ },
+ {
+  "id": "d02",
+  "ch": "gus",
+  "text": "Not yet, boss.",
+  "t0": 40.541,
+  "t1": 41.57
+ },
+ {
+  "id": "d03",
+  "ch": "hale",
+  "text": "Give it time.",
+  "t0": 42.25,
+  "t1": 43.862
+ },
+ {
+  "id": "d04",
+  "ch": "gus",
+  "text": "Boss. I can blow it out.",
+  "t0": 93.99,
+  "t1": 95.693
+ },
+ {
+  "id": "d05",
+  "ch": "hale",
+  "text": "You hear that? The Firecracker wants to fight a fire... with a bomb.",
+  "t0": 97.673,
+  "t1": 102.941
+ },
+ {
+  "id": "d06",
+  "ch": "gus",
+  "text": "It's not a bomb, boss. It's a breath.",
+  "t0": 103.581,
+  "t1": 106.361
+ },
+ {
+  "id": "d07",
+  "ch": "hale",
+  "text": "Get him out of here.",
+  "t0": 106.981,
+  "t1": 108.357
+ },
+ {
+  "id": "d08",
+  "ch": "hale",
+  "text": "Get me the Firecracker.",
+  "t0": 181.058,
+  "t1": 182.97
+ },
+ {
+  "id": "d09",
+  "ch": "gus",
+  "text": "Everybody back. Way back.",
+  "t0": 192.27,
+  "t1": 195.206
+ },
+ {
+  "id": "d10",
+  "ch": "hale",
+  "text": "Firecracker.",
+  "t0": 220.892,
+  "t1": 222.517
+ },
+ {
+  "id": "d11",
+  "ch": "gus",
+  "text": "Boss.",
+  "t0": 223.197,
+  "t1": 223.765
+ },
+ {
+  "id": "d12",
+  "ch": "hale",
+  "text": "Next time a well catches fire... you're the first man I call.",
+  "t0": 224.545,
+  "t1": 228.984
+ }
+]

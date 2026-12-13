@@ -1,1 +1,2 @@
 2d-crayon-channel/film4-stilts/out/*.mp4 filter=lfs diff=lfs merge=lfs -text
+2d-crayon-channel/film5-firecracker/out/*.mp4 filter=lfs diff=lfs merge=lfs -text

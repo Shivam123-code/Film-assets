@@ -1,0 +1,23 @@
+// FILM 5 cast (1913 oil field + the real-life coda) for the ported RC cut-out characters
+import { LOOKS, SHAPES } from './charparts.js';
+const add = (who, look, shape) => { LOOKS[who] = look; SHAPES[who] = { w: 1.03, h: 0.97, jaw: 0.08, sq: 2.25, sk: 0.02, lean: 0.0, tilt: 0.0, ...shape }; };
+// Hale, the field boss: fedora, brown vest, big mustache, sunburnt
+add('hale', { skin: '#e6b08e', hair: '#3a2a22', hairStyle: 'part', hat: 'fedora', hatCol: '#5a4632', hatBand: '#2a1f1a', outfit: 'vest', main: '#6a4a2e', second: '#ece0c4', accent: '#b2391f', pants: '#3a3228', mustache: true, wide: 1.32, shoe: '#2a1d1a' }, { w: 1.08, h: 0.96, jaw: 0.18, sq: 2.5 });
+add('halesoot', { skin: '#8a6656', hair: '#2a1f1a', hairStyle: 'part', hat: 'fedora', hatCol: '#3a3028', hatBand: '#1a1410', outfit: 'vest', main: '#3e2e22', second: '#8a8478', accent: '#6a2a1a', pants: '#2a2620', mustache: true, wide: 1.32, shoe: '#1a1410' }, { w: 1.08, h: 0.96, jaw: 0.18, sq: 2.5 });
+// Gus, the well shooter: flat cap, denim overalls, rolled sleeves, calm
+add('gus', { skin: '#e8c4a4', hair: '#5a3a22', hairStyle: 'slick', hat: 'cap', hatCol: '#4a4a52', outfit: 'overalls', main: '#d8c8a8', second: '#3a5a7a', accent: '#c8862a', bigArms: true, wide: 1.04, shoe: '#3a2620' }, { w: 1.0, h: 1.0, jaw: 0.06, sq: 2.1, sk: -0.01 });
+add('guswet', { skin: '#dcb898', hair: '#3a2a1e', hairStyle: 'slick', hat: 'cap', hatCol: '#2e2e36', outfit: 'overalls', main: '#a89a80', second: '#24405a', accent: '#8a5a1a', bigArms: true, wide: 1.04, shoe: '#2a1d1a' }, { w: 1.0, h: 1.0, jaw: 0.06, sq: 2.1, sk: -0.01 });
+// the crew
+add('crew1', { skin: '#c8946e', hair: '#2a1f1a', hairStyle: 'part', hat: 'cap', hatCol: '#6a5a40', outfit: 'overalls', main: '#c8b898', second: '#5a4a3a', accent: '#c8862a', mustache: true, wide: 1.12, shoe: '#2a1d1a' }, { w: 1.04, jaw: 0.12, sq: 2.3 });
+add('crew2', { skin: '#8a5a3e', hair: '#1e1612', hairStyle: 'part', hat: 'fedora', hatCol: '#7a6a4a', hatBand: '#3a2a1e', outfit: 'vest', main: '#4a4038', second: '#d8ccb0', accent: '#2f6f73', pants: '#3a3a40', wide: 1.08, shoe: '#2a1d1a' }, { w: 1.02, jaw: 0.1 });
+add('crew3', { skin: '#f2d0b0', hair: '#b8762a', hairStyle: 'part', hat: 'cap', hatCol: '#3a4a5a', outfit: 'overalls', main: '#e0d0b0', second: '#6a4a2a', accent: '#d0532f', wide: 1.0, scale: 0.97, shoe: '#3a2620' }, { w: 0.98, jaw: 0.04, sq: 2.0 });
+add('crew4', { skin: '#d8a882', hair: '#2a1f1a', hairStyle: 'bald', hat: 'fedora', hatCol: '#4a3e30', hatBand: '#1a1410', outfit: 'overalls', main: '#b8a888', second: '#3a4a5a', accent: '#c8862a', beard: '#3a2a22', beardLong: 0.3, wide: 1.2, shoe: '#2a1d1a' }, { w: 1.06, jaw: 0.16, sq: 2.4 });
+add('crew5', { skin: '#a8724e', hair: '#1e1612', hairStyle: 'slick', hat: 'cap', hatCol: '#8a3a2a', outfit: 'vest', main: '#5a5040', second: '#e8dcc0', accent: '#c8862a', pants: '#3a3228', mustache: true, wide: 1.1, shoe: '#2a1d1a' }, { w: 1.02, jaw: 0.1 });
+add('crew6', { skin: '#f0c8a0', hair: '#4a3a2a', hairStyle: 'part', hat: 'boater', hatCol: '#d8b878', hatBand: '#3a2a1e', outfit: 'overalls', main: '#d8ccb0', second: '#4a5a3a', accent: '#c8862a', wide: 1.06, shoe: '#2a1d1a' }, { w: 1.0, jaw: 0.08 });
+// the real-life coda
+add('karl', { skin: '#e8c4a4', hair: '#4a3a2a', hairStyle: 'part', hat: 'fedora', hatCol: '#5a5048', hatBand: '#2a1f1a', outfit: 'vest', main: '#3a3a40', second: '#e0d4b8', accent: '#6a2a1a', pants: '#2c2c34', mustache: true, wide: 1.12, shoe: '#2a1d1a' }, { w: 1.04, jaw: 0.12 });
+add('alexander', { skin: '#dcb090', hair: '#2a1f1a', hairStyle: 'part', hat: 'cap', hatCol: '#3a3a3a', outfit: 'overalls', main: '#d0c4a8', second: '#4a4038', accent: '#8a5a1a', wide: 1.1, shoe: '#2a1d1a' }, { w: 1.03, jaw: 0.1 });
+add('myron', { skin: '#f0d0b4', hair: '#6a4a2a', hairStyle: 'kid', hat: 'cap', hatCol: '#5a4a3a', outfit: 'kid', main: '#d8c8a0', second: '#4a5a6a', accent: '#7a3b22', scale: 0.8, headK: 1.06, shoe: '#3a2620' });
+add('kinley', { skin: '#e6c0a0', hair: '#8a8078', hairStyle: 'part', hat: 'fedora', hatCol: '#7a7068', hatBand: '#2a2620', outfit: 'suit', main: '#4a4a58', second: '#f0e6d0', accent: '#b2391f', pants: '#3a3a48', mustache: true, wide: 1.12, shoe: '#2a1d1a' }, { w: 1.04, jaw: 0.12, sq: 2.3 });
+add('adair', { skin: '#f0c8a8', hair: '#c86a3a', hairStyle: 'part', hat: 'cap', hatCol: '#d02a1e', outfit: 'overalls', main: '#d02a1e', second: '#c8281e', accent: '#f2c020', wide: 1.08, shoe: '#2a1d1a' }, { w: 1.04, jaw: 0.1 });
+export const WELL_CAST = ['hale', 'halesoot', 'gus', 'guswet', 'crew1', 'crew2', 'crew3', 'crew4', 'crew5', 'crew6', 'karl', 'alexander', 'myron', 'kinley', 'adair'];
