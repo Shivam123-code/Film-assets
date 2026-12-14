@@ -11,6 +11,7 @@ HELD.nozzle = (h) => h.add(heldMesh('nozzle', g => { const k = new Kit(); k.add(
 HELD.wrench = (h) => h.add(heldMesh('wrench', g => { const k = new Kit(); k.box(0.05, 0.5, 0.04, M.brass, 0, -0.18, 0.02, [0, 0, 0], 0.012); k.add(new THREE.TorusGeometry(0.07, 0.025, 6, 12, Math.PI * 1.5), M.brass, [0, 0.1, 0.02]); kitG(k, g); }));
 HELD.bucket = (h) => h.add(heldMesh('bucket', g => { const k = new Kit(); k.cylY(0.13, 0.1, 0.22, M.wood, 0, -0.16, 0.02, 12); k.add(new THREE.TorusGeometry(0.12, 0.01, 4, 12, Math.PI), M.iron, [0, -0.05, 0.02]); kitG(k, g); }));
 HELD.match = (h) => h.add(heldMesh('match', g => { const k = new Kit(); k.box(0.012, 0.12, 0.012, M.woodL, 0, 0.02, 0.02, [0, 0, 0], 0.003); k.sphere(0.018, M.red, 0, 0.09, 0.02); kitG(k, g); }));
+HELD.nitro = (h) => h.add(heldMesh('nitro', g => { const k = new Kit(); k.cylY(0.17, 0.17, 0.32, M.red, 0, -0.24, 0.04, 16); k.cylY(0.18, 0.18, 0.035, M.iron, 0, -0.11, 0.04, 16); k.cylY(0.18, 0.18, 0.035, M.iron, 0, -0.37, 0.04, 16); k.cylY(0.175, 0.175, 0.09, M.cream, 0, -0.24, 0.04, 16); k.cylY(0.03, 0.03, 0.05, M.iron, 0.07, -0.06, 0.04, 8); k.beam(V(0.07, -0.05, 0.04), V(0.13, 0.07, 0.06), 0.018, 0.018, M.black, 0.005); kitG(k, g); }));
 // ---------------------------------------------------------------- the long pole with the nitro drum hanging off its end (placed from Gus's hands each frame)
 export const POLE = new THREE.Group(); scene.add(POLE); POLE.visible = false;
 export const POLE_LEN = 6.2;

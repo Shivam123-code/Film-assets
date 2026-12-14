@@ -4,7 +4,8 @@ import { W, H, renderer, scene, camera, sun, hemi } from '/web/world.js';
 import { skyState, applySky } from '/web/sky.js';
 import { composer, dof, grade, bloom, inkSetup } from '/web/post.js';
 import { M, GRP, ground, W1, W2, W0, CAMP, TANKS, CRANE, CANDLE, KUWAIT, D1, D2, D0, WELLTOP, SCORCH, PIPE_M, CAP, CAP_M, CABLE, setCrane, BOOM_LEN, CANDLE_TOP, KW_WELLS, OFFICE, WAGONS, CRANEG } from '/web/field.js';
-import { Flame, fxBegin, fxEnd, emit, SMOKE, STEAM, DUST, EMBER, DROPS, Hose, Column, blast, OilRun } from '/web/fire.js';
+import { Flame, fxBegin, fxEnd, emit, SMOKE, STEAM, DUST, EMBER, DROPS, Hose, Column, blast, OilRun, RealFire } from '/web/fire.js';
+const RFIRE = new RealFire(1);   // thumbnails only (window.THUMB.realFire)
 import { POLE, POLE_LEN, setPole, drumWorld, setTorpedo, XC, XFLAME_AT, setLayer, buildTri, setTri, TRI_P, setShock } from '/web/props5.js';
 import { buildCharacter, setCharTint } from '/web/rc/rig.js';
 import '/web/rc/well_cast.js';
@@ -307,6 +308,8 @@ function setState(t) {
   // soaking water
   if (within(t, tSoaks, tSoaks + 1.2)) emit(DROPS, t, { rate: 40, life: 0.8, src: () => GW0.clone().add(V(0, 2.2, 0)), vel: [0, -1, 0], grow: [0.12, 0.18], alpha: 0.85, color: [0.6, 0.78, 0.95], wind: [0, 0, 0], jitter: 0.8, from: tSoaks, to: tSoaks + 0.8, seed: 41, gravity: 9 });
   fxEnd();
+  if (TH && TH.realFire) { const R = TH.realFire; F1.g.visible = false; F2.g.visible = false; RFIRE.set(true, V(...R.at), R.w, R.h, { t: R.t ?? t, wind: R.wind ?? 0.6, seed: R.seed, mode: R.mode || 0 }); if (F1.light) F1.light.intensity = R.light ?? 60; } else RFIRE.set(false);
+  if (TH && TH.noSmoke) SMOKE.mesh.visible = false;
   // --- characters
   for (const o of PEOPLE) scene.remove(o); PEOPLE.length = 0;
   setFaceLight(night ? 'night' : 'golden', 0, s.sun.clone()); setCharTint(new THREE.Color(night ? '#c8b0a8' : '#ffffff'));
@@ -334,7 +337,10 @@ const CHUNKS = (() => { const out = []; let cur = []; const flush = () => { if (
 function caption(t) { const c = CHUNKS.find(c => t >= c.t0 - 0.07 && t < c.end); if (!c) return; const y = H * 0.855;
   o2.save(); o2.font = '800 66px Nunito'; o2.textAlign = 'center'; o2.textBaseline = 'middle'; o2.lineJoin = 'round'; o2.shadowColor = 'rgba(0,0,0,0.45)'; o2.shadowBlur = 10; o2.shadowOffsetY = 4; o2.lineWidth = 10; o2.strokeStyle = '#111'; o2.strokeText(c.text, W / 2, y);
   o2.shadowColor = 'transparent'; o2.fillStyle = '#ffffff'; o2.fillText(c.text, W / 2, y); o2.restore(); }
-window.renderFrame = function (f) { const t = f / FPS; setState(t); composer.render(); o2.drawImage(renderer.domElement, 0, 0);
+window.renderFrame = function (f) { const t = f / FPS; setState(t);
+  if (window.ONLYPEOPLE) { const keep = new Set(); PEOPLE.forEach(o => o.traverse(q => keep.add(q))); scene.traverse(o => { if ((o.isMesh || o.isLine || o.isPoints || o.isSprite) && !keep.has(o)) o.visible = false; });
+    scene.background = new THREE.Color(0, 1, 0); scene.fog = null; grade.uniforms.crayon.value = 0; dof.uniforms.aper.value = 0; }
+  composer.render(); o2.drawImage(renderer.domElement, 0, 0); if (window.ONLYPEOPLE) return outC.toDataURL('image/png');
   const vg = o2.createRadialGradient(W / 2, H / 2, H * 0.45, W / 2, H / 2, H * 1.0); vg.addColorStop(0, 'rgba(20,10,30,0)'); vg.addColorStop(1, 'rgba(20,10,30,0.2)'); o2.fillStyle = vg; o2.fillRect(0, 0, W, H);
   if (!window.NOCAP) caption(t); return outC.toDataURL(window.PNG ? 'image/png' : 'image/jpeg', 0.93); };
 window.stateOnly = (t) => setState(t);

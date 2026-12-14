@@ -113,3 +113,41 @@ export class OilRun {
   set(t, u, k = 1) { this.mesh.visible = u > 0; const n = this.mesh.geometry.index.count; this.mesh.geometry.setDrawRange(0, Math.floor(n * Math.min(1, u) / 6) * 6);
     this.flames.forEach((f, i) => { const on = u > (i + 0.5) / 9 ? Math.min(1, (u - (i + 0.5) / 9) * 9) * k : 0; f.set(t, on, { lightK: 0 }); }); }
 }
+// ---------------------------------------------------------------- RealFire: thumbnail-grade burning oil fire (domain-warped turbulence, tongues, white-hot core, black oil smoke). Camera-facing, depth-tested.
+const RF_FS = `uniform float uT, uSeed, uAsp, uWind, uMode; varying vec2 vUv;
+  float h2(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+  float vn(vec2 p){ vec2 i = floor(p), f = fract(p); f = f * f * (3. - 2. * f); return mix(mix(h2(i), h2(i + vec2(1, 0)), f.x), mix(h2(i + vec2(0, 1)), h2(i + vec2(1, 1)), f.x), f.y); }
+  float fbm(vec2 p){ float s = 0., a = .5; mat2 R = mat2(.8, .6, -.6, .8); for (int i = 0; i < 7; i++) { s += a * vn(p); p = R * p * 2.03 + 3.1; a *= .5; } return s; }
+  void main(){
+    vec2 uv = vUv; float y = uv.y; vec2 p = vec2((uv.x - .5) * uAsp, y);
+    vec2 q = vec2(fbm(p * 2.2 + vec2(uSeed, -uT * 1.3)), fbm(p * 2.2 + vec2(uSeed + 5.2, -uT * 1.3 + 1.7)));
+    float n = fbm(p * vec2(3.2, 2.0) + q * 2.6 + vec2(uSeed * 1.7, -uT * 2.6));
+    float n2 = fbm(p * vec2(8.5, 4.5) + q * 1.8 + vec2(-uSeed, -uT * 4.));
+    float lean = (q.x - .5) * .30 * y + uWind * y * y * .3;
+    // blowout shape: a jet at the wellhead that billows wide, then breaks into tongues
+    float hw = .05 + .30 * smoothstep(.0, .30, y) - .16 * smoothstep(.40, .75, y) + (q.y - .5) * .12 * y;
+    float d = abs(uv.x - .5 - lean) / max(.03, hw);
+    float S = 1. - d * d * .85 - pow(y / .66, 2.2);
+    float T = S * .95 + (n - .5) * 1.7 + (n2 - .5) * .7;
+    if (uMode > .5) { vec2 cc = (uv - vec2(.5, .42)) * vec2(uAsp, 1.); float r = length(cc) / .30; float ang = atan(cc.y, cc.x);
+      float rn = fbm(vec2(ang * 2.2 + uSeed, r * 2.5 - uT)) ; S = 1. - r * r * (.75 + .9 * (rn - .5)); T = S * .72 + (n - .5) * 2.0 + (n2 - .5) * .9 + .02; }
+    T = clamp(T, 0., 1.);
+    vec3 c = mix(vec3(.42, .03, .005), vec3(.80, .16, .015), smoothstep(.12, .32, T));
+    c = mix(c, vec3(.96, .38, .03), smoothstep(.32, .55, T)); c = mix(c, vec3(1., .62, .12), smoothstep(.55, .78, T)); c = mix(c, vec3(1., .84, .42), smoothstep(.84, .98, T));
+    c *= .88 + .3 * T; float fa = smoothstep(.10, .26, T);
+    // black oil smoke: rolls off the flame tips, widens and drifts with the wind
+    float px = uv.x - .5 - uWind * (y - .35) * (y - .35) * 1.1 - (q.y - .5) * .3 * y;
+    float pw = .08 + .55 * max(0., y - .35); float sm = fbm(vec2(px * 3.4 + uSeed, y * 2.6 - uT * .5) + q * 1.6);
+    float sd = abs(px) / pw + (.55 - sm) * 1.6;
+    float Sm = smoothstep(.30, .52, y) * smoothstep(1.1, .45, sd) * smoothstep(1., .86, y);
+    if (uMode > .5) { vec2 cc = (uv - vec2(.5, .45)) * vec2(uAsp, 1.); float r = length(cc) / .44; Sm = smoothstep(1.15, .55, r + (.55 - sm) * 1.4) * (1. - smoothstep(.0, .25, -cc.y - .2)); }
+    vec3 sc = mix(vec3(.035, .03, .028), vec3(.16, .135, .12), smoothstep(.45, .85, sm)) + vec3(.62, .22, .04) * smoothstep(.58, .36, y) * sm * 1.2;
+    vec3 col = mix(sc, c, fa); float a = max(fa, Sm * .97);
+    if (a < .004) discard; gl_FragColor = vec4(col, a); }`;
+export class RealFire {
+  constructor(seed = 1) { this.mat = new THREE.ShaderMaterial({ vertexShader: `varying vec2 vUv; void main(){ vUv = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.); }`, fragmentShader: RF_FS, transparent: true, depthWrite: true, toneMapped: false,
+      uniforms: { uT: { value: 0 }, uSeed: { value: seed * 3.7 }, uAsp: { value: 0.5 }, uWind: { value: 0.6 }, uMode: { value: 0 } } });
+    const g = new THREE.PlaneGeometry(1, 1); g.translate(0, 0.5, 0); this.mesh = new THREE.Mesh(g, this.mat); this.mesh.userData.outlineParameters = { visible: false }; this.mesh.userData.noProbe = true; this.mesh.renderOrder = 9; this.mesh.visible = false; scene.add(this.mesh); }
+  set(on, base, w, h, { t = 0, wind = 0.6, seed, mode = 0 } = {}) { this.mesh.visible = on; if (!on) return; const cp = camera.position; this.mesh.position.copy(base); this.mesh.rotation.set(0, Math.atan2(cp.x - base.x, cp.z - base.z), 0); this.mesh.scale.set(w, h, 1);
+    const u = this.mat.uniforms; u.uT.value = t; u.uAsp.value = w / h; u.uWind.value = wind; u.uMode.value = mode; if (seed !== undefined) u.uSeed.value = seed; }
+}

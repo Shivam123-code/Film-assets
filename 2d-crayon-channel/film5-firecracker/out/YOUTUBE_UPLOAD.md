@@ -4,13 +4,15 @@
 **Captions:** `captions_en.srt` (English, timed to the narration and the character lines).
 
 ## Titles + thumbnails (A/B/C test set)
+Built in the style of your best-performing thumbnail ("HE SHOT GOLD?!"): one big glowing character on the left, a dark realistic background with a real burning fire, one bright hook, and two lines of huge text on the right (white + gold).
+
 | Set | Title | Thumbnail |
 |---|---|---|
-| A | He Blew Out an Oil Fire… With a Bomb | `thumb4k_A_blow_it_out.jpg` ("BLOW IT OUT?!": Gus, a lit match and the nitro drum in front of the burning well) |
-| B | They Laughed at the Man Who Fought Fire With a Bomb | `thumb4k_B_a_bomb.jpg` ("A BOMB?!": Hale and the crew laughing at a calm Gus) |
-| C | This Fire Burned for 11 Days. One Bomb Put It Out in a Second. | `thumb4k_C_11_days.jpg` (before/after split: "11 DAYS" fire vs. "1 SECOND" later) |
+| A | He Bombed an Oil Fire… and It Went Out | `thumb4k_A_he_bombed_a_fire.jpg` ("HE BOMBED A FIRE?!": Gus grinning, fuse sparking on the nitro drum, the well fire roaring behind) |
+| B | They Laughed at the Man Who Fought Fire With a Bomb | `thumb4k_B_with_a_bomb.jpg` ("WITH A BOMB?!": Hale laughing and pointing at the burning well) |
+| C | One BOOM and an 11-Day Oil Fire Was Gone | `thumb4k_C_one_boom.jpg` ("ONE BOOM. FIRE OUT?!": Gus in front of the nitro fireball) |
 
-- Start with **A**: one face, one prop, one huge fire, three words.
+- Start with **A**: it's the closest match to your best performer.
 - Use YouTube's "Test & compare" with all three.
 - The 720p copies (`thumb720_*.jpg`, under 2 MB) are for uploading from a phone.
 
